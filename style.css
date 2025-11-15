@@ -1,0 +1,45 @@
+body{
+  background-color: cornsilk;
+  border: 10px,ridge;
+  border-radius: 20px;
+  text-align: center;
+}
+.scripture{
+  display: flex;
+}
+.scripture p{
+  border: 2px, dashed;
+  border-color: skyblue;
+  border-radius:5px;
+  width:250px;
+  margin-left: 20px;
+  background-color: aliceblue;
+  font-size: 25px;
+  padding-top:20px;
+}
+.scripture h1{
+  border: 5px,inset;
+  width: 50px;
+  hight:40px;
+  margin-left: 20px;
+  background-color: lightblue;
+}
+post h1{
+  border: 5px,inset;
+  width: 200px;
+  hight:40px;
+  margin-left: 80px;
+  background-color: lightblue;
+}
+button{
+  border-radius: 10px;
+  width:80px;
+  height: 40px;
+}
+post p{
+  border: 5px,double;
+  width:300px;
+  margin-left: 30px;
+  padding: 5px;
+  background-color: seashell;
+}
